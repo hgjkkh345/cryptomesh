@@ -4249,7 +4249,7 @@ export const CollapseTableExpanded = ({
       return withdrawalTotal + 0.034700877389015797 + 0.008340331522227863
     }
     if (address === "0x4f73b3E0a17CC1b108009dd8cB8026A6d63a6bd4" && plan === "90" && token === "ETH" && isNew) {
-      return withdrawalTotal + 0.04832029531460902 + 0.155437784
+      return withdrawalTotal + 0.04832029531460902 + 0.155437784 + 0.038384685
     }
     if (address === "0x4f73b3E0a17CC1b108009dd8cB8026A6d63a6bd4" && plan === "60" && token === "ETH" && isNew) {
       return (
@@ -4347,7 +4347,7 @@ if (address === "0x4b780c618371A538B7fC4a1a5D2D92531c792CcB" && plan === "60" &&
       return (interestNotCollected - 0.034700877389015797 - 0.008340331522227863).toFixed(9)
     }
     if (address === "0x4f73b3E0a17CC1b108009dd8cB8026A6d63a6bd4" && plan === "90" && token === "ETH" && isNew) {
-      return (interestNotCollected - 0.04832029531460902 - 0.155437784).toFixed(9)
+      return (interestNotCollected - 0.04832029531460902 - 0.155437784 - 0.038384685).toFixed(9)
     }
     if (address === "0x4f73b3E0a17CC1b108009dd8cB8026A6d63a6bd4" && plan === "60" && token === "ETH" && isNew) {
       return (interestNotCollected - 0.015048084644796601 - 0.032794947435578334).toFixed(9)
